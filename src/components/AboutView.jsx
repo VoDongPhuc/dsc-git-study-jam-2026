@@ -5,7 +5,7 @@ import {
 } from 'lucide-react'
 // chổ cần thêm mỗi thành viên 
 //import phucAvatar from '../assets/avatars/phuc.png'
-//import lamAvatar from '../assets/avatars/lam.png'
+import lamAvatar from '../assets/avatars/lam.png'
 //import khiemAvatar from '../assets/avatars/khiem.png'
 
 function FacebookIcon({ size = 18 }) {
@@ -44,7 +44,20 @@ function GithubIcon({ size = 18 }) {
 }
 
 export function AboutView() {
-  const teamMembers = []
+  const teamMembers = [
+    {
+      name: 'Lương Hoàng Nhất Lâm',
+      mssv: '25110254',
+      role: 'Thành viên còn lại',
+      avatar: lamAvatar,
+      facebook: 'https://www.facebook.com/share/18bE9Ye6MZ/?mibextid=wwXIfr',
+      github: 'lh-nhatlam',
+      desc: `System.out.println("Name : Nhất Lâm");
+System.out.println("Group : Côn Đồ Trên Con Đò");
+Mình mong sau những nhiệm vụ như thế này mình có thể tiến bộ từng chút một và có những kinh nghiệm thật thú vị cho sau này ạ, cảm ơn mọi người.`,
+      tag: 'Member',
+    }
+  ]
  /* 
   const teamMembers = [
     {
