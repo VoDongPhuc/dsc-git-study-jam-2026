@@ -3,9 +3,10 @@ import {
   Users,
   ExternalLink,
 } from 'lucide-react'
-import phucAvatar from '../assets/avatars/phuc.png'
-import lamAvatar from '../assets/avatars/lam.png'
-import khiemAvatar from '../assets/avatars/khiem.png'
+// chổ cần thêm mỗi thành viên 
+//import phucAvatar from '../assets/avatars/phuc.png'
+//import lamAvatar from '../assets/avatars/lam.png'
+//import khiemAvatar from '../assets/avatars/khiem.png'
 
 function FacebookIcon({ size = 18 }) {
   return (
@@ -43,6 +44,8 @@ function GithubIcon({ size = 18 }) {
 }
 
 export function AboutView() {
+  const teamMembers = []
+ /* 
   const teamMembers = [
     {
       name: 'Võ Đông Phúc',
@@ -78,7 +81,7 @@ Mình mong sau những nhiệm vụ như thế này mình có thể tiến bộ 
       tag: 'Member',
     },
   ]
-
+*/
   return (
     <div className="about-view section-padding" style={{ minHeight: '75vh' }}>
       <div className="container">
@@ -107,7 +110,7 @@ Mình mong sau những nhiệm vụ như thế này mình có thể tiến bộ 
               textAlign: 'center',
             }}
           >
-            Côn Đồ Trên Con Đò (HCM-UTE DSC)
+            Côn Đò Trên Con Đồ (HCM-UTE DSC)
           </h3>
 
           <div

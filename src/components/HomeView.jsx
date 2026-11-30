@@ -42,7 +42,7 @@ export function HomeView() {
               <div className="team-meta-box">
                 <span className="team-meta-label">🏷️ Tên nhóm:</span>
                 <span className="team-meta-value" style={{ fontWeight: 700, color: 'var(--dsc-orange)' }}>
-                  Côn Đồ Trên Con Đò
+                  Côn Đò Trên Con Đồ
                 </span>
                 <span className="team-meta-label">✨ Slogan của nhóm:</span>
                 <span className="team-slogan-italic">
