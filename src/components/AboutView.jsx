@@ -6,7 +6,7 @@ import {
 // chổ cần thêm mỗi thành viên 
 //import phucAvatar from '../assets/avatars/phuc.png'
 //import lamAvatar from '../assets/avatars/lam.png'
-//import khiemAvatar from '../assets/avatars/khiem.png'
+import khiemAvatar from '../assets/avatars/khiem.png'
 
 function FacebookIcon({ size = 18 }) {
   return (
@@ -44,7 +44,16 @@ function GithubIcon({ size = 18 }) {
 }
 
 export function AboutView() {
-  const teamMembers = []
+  const teamMembers = [{
+      name: 'Nguyễn Trọng Khiêm',
+      mssv: '25119102',
+      role: 'Thành viên',
+      avatar: khiemAvatar,
+      facebook: 'https://www.facebook.com/nguyen.trong.khiem.638790/about?locale=vi_VN',
+      github: 'nt-khiem',
+      desc: `Xin chào, mình là Nguyễn Trọng Khiêm, thành viên của team Côn đồ trên con đò. Hiện tại mình mới bắt đầu tiếp cận với Git nên còn nhiều bỡ ngỡ, nhưng mình cam kết sẽ nỗ lực 500% để học hỏi và hoàn thành tốt nhất mọi nhiệm vụ được giao. Rất mong nhận được sự hỗ trợ từ cả nhóm.`,
+      tag: 'Member',
+    }]
  /* 
   const teamMembers = [
     {
