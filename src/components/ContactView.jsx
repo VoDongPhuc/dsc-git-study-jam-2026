@@ -40,72 +40,13 @@ export function ContactView() {
             Liên hệ
           </h1>
           <p className="section-desc">
-            Kết nối với đội ngũ thực hiện dự án Côn Đồ Trên Con Đò và Ban chủ nhiệm CLB HCMUTE Developer Student Club.
+            Kết nối với đội ngũ thực hiện dự án Côn Đò Trên Con Đồ và Ban chủ nhiệm CLB HCMUTE Developer Student Club.
           </p>
         </div>
 
         {/* Contact Content Grid */}
         <div className="contact-grid">
           {/* Left Column: Direct Info Cards */}
-          <div className="contact-card">
-            <h3 style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-main)', marginBottom: '8px' }}>
-              Thông Tin Liên Hệ CLB
-            </h3>
-            <p style={{ fontSize: '0.92rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
-              Mọi thắc mắc về kỹ thuật Git, quy trình Pull Request hoặc hợp tác cùng CLB, bạn có thể liên hệ trực tiếp qua các kênh sau:
-            </p>
-
-            <div className="contact-info-list">
-              <div className="contact-info-item">
-                <div className="contact-info-icon">
-                  <MapPin size={22} />
-                </div>
-                <div>
-                  <div style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-main)' }}>
-                    Địa điểm sinh hoạt
-                  </div>
-                  <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginTop: '2px' }}>
-                    Trường ĐH Sư phạm Kỹ thuật TP.HCM (HCMUTE)<br />
-                    Số 1 Võ Văn Ngân, Phường Linh Chiểu, TP. Thủ Đức, TP.HCM
-                  </div>
-                </div>
-              </div>
-
-              <div className="contact-info-item">
-                <div className="contact-info-icon">
-                  <Mail size={22} />
-                </div>
-                <div>
-                  <div style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-main)' }}>
-                    Email hỗ trợ
-                  </div>
-                  <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginTop: '2px' }}>
-                    dsc.hcmute@gmail.com
-                  </div>
-                </div>
-              </div>
-
-              <div className="contact-info-item">
-                <div className="contact-info-icon">
-                  <Globe size={22} />
-                </div>
-                <div>
-                  <div style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-main)' }}>
-                    Trang web chính thức
-                  </div>
-                  <a
-                    href="https://hcmute-dsc.io.vn"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{ fontSize: '0.88rem', color: 'var(--dsc-orange)', fontWeight: 600, marginTop: '2px', display: 'inline-block' }}
-                  >
-                    hcmute-dsc.io.vn ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
           {/* Right Column: Contact Message Form */}
           <div className="contact-card">
             <h3 style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-main)', marginBottom: '20px' }}>
